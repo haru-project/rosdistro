@@ -123,6 +123,10 @@ strawberry_ros_azure_kinect:
     focal: [ros-noetic-strawberry-ros-azure-kinect]
     noble: [ros-jazzy-strawberry-ros-azure-kinect]
 
+strawberry_ros_calibration:
+  ubuntu:
+    noble: [ros-jazzy-strawberry-ros-calibration]
+
 strawberry_ros_dialog:
   ubuntu:
     xenial: [ros-kinetic-strawberry-ros-dialog]
