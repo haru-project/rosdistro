@@ -1467,3 +1467,10 @@ robot_adapter:
     - ros-humble-robot-adapter
     noble:
     - ros-jazzy-robot-adapter
+
+strawberry_ros_calibration:
+  ubuntu:
+    jammy:
+    - ros-humble-strawberry-ros-calibration
+    noble:
+    - ros-jazzy-strawberry-ros-calibration
